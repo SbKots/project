@@ -15,15 +15,23 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = tasklists
-build_property.ProjectDir = C:\Users\teawi\Downloads\Telegram Desktop\tasklists\
+build_property.ProjectDir = C:\Users\SberKot\Desktop\project\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/teawi/Downloads/Telegram Desktop/tasklists/App.axaml]
+[C:/Users/SberKot/Desktop/project/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/teawi/Downloads/Telegram Desktop/tasklists/Views/EditTaskWindow.axaml]
+[C:/Users/SberKot/Desktop/project/Views/CompletedTasksPage.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/teawi/Downloads/Telegram Desktop/tasklists/Views/MainWindow.axaml]
+[C:/Users/SberKot/Desktop/project/Views/EditTaskWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/SberKot/Desktop/project/Views/MainPage.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/SberKot/Desktop/project/Views/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

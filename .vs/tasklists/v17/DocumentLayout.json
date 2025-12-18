@@ -1,37 +1,61 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\",
+  "WorkspaceRootPath": "C:\\Users\\SberKot\\Desktop\\project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\downloads\\telegram desktop\\tasklists\\views\\edittaskwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\edittaskwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\downloads\\telegram desktop\\tasklists\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\downloads\\telegram desktop\\tasklists\\models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\views\\mainpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\mainpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\downloads\\telegram desktop\\tasklists\\tasklists.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:tasklists.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\views\\edittaskwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\edittaskwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\downloads\\telegram desktop\\tasklists\\views\\edittaskwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\views\\completedtaskspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\completedtaskspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\views\\edittaskwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\edittaskwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\downloads\\telegram desktop\\tasklists\\tasklists.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:tasklists.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\viewmodels\\completedtasksviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\completedtasksviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\downloads\\telegram desktop\\tasklists\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\downloads\\telegram desktop\\tasklists\\viewmodels\\edittaskviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\views\\completedtaskspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\completedtaskspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\views\\mainpage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\mainpage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\tasklists.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:tasklists.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\tasklists.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:tasklists.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\sberkot\\desktop\\project\\viewmodels\\edittaskviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\edittaskviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -42,40 +66,85 @@
       "DocumentGroups": [
         {
           "DockedWidth": 220,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "tasklists",
-              "DocumentMoniker": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\tasklists.csproj",
-              "RelativeDocumentMoniker": "tasklists.csproj",
-              "ToolTip": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\tasklists.csproj",
-              "RelativeToolTip": "tasklists.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-12-18T07:03:02.953Z",
-              "EditorCaption": ""
+              "DocumentIndex": 1,
+              "Title": "MainPage.axaml",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Views\\MainPage.axaml",
+              "RelativeDocumentMoniker": "Views\\MainPage.axaml",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Views\\MainPage.axaml",
+              "RelativeToolTip": "Views\\MainPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T16:37:49.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAqwGcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:34:00.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CompletedTasksViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\ViewModels\\CompletedTasksViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CompletedTasksViewModel.cs",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\ViewModels\\CompletedTasksViewModel.cs",
+              "RelativeToolTip": "ViewModels\\CompletedTasksViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:32:11.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Views\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Views\\MainWindow.axaml.cs",
+              "RelativeToolTip": "Views\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T17:00:18.172Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "EditTaskWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\Views\\EditTaskWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Views\\EditTaskWindow.axaml.cs",
               "RelativeDocumentMoniker": "Views\\EditTaskWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\Views\\EditTaskWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Views\\EditTaskWindow.axaml.cs",
               "RelativeToolTip": "Views\\EditTaskWindow.axaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T09:46:04.178Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-17T09:46:04.178Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "EditTaskWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Views\\EditTaskWindow.axaml",
+              "RelativeDocumentMoniker": "Views\\EditTaskWindow.axaml",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Views\\EditTaskWindow.axaml",
+              "RelativeToolTip": "Views\\EditTaskWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T07:39:41.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "MainWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\Views\\MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Views\\MainWindow.axaml",
               "RelativeDocumentMoniker": "Views\\MainWindow.axaml",
-              "ToolTip": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Views\\MainWindow.axaml",
               "RelativeToolTip": "Views\\MainWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-12-17T07:39:52.289Z",
@@ -83,23 +152,57 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EditTaskWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\Views\\EditTaskWindow.axaml",
-              "RelativeDocumentMoniker": "Views\\EditTaskWindow.axaml",
-              "ToolTip": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\Views\\EditTaskWindow.axaml",
-              "RelativeToolTip": "Views\\EditTaskWindow.axaml",
+              "DocumentIndex": 3,
+              "Title": "CompletedTasksPage.axaml",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Views\\CompletedTasksPage.axaml",
+              "RelativeDocumentMoniker": "Views\\CompletedTasksPage.axaml",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Views\\CompletedTasksPage.axaml",
+              "RelativeToolTip": "Views\\CompletedTasksPage.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-17T07:39:41.34Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-18T16:39:37.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Views\\MainPage.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\MainPage.axaml.cs",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Views\\MainPage.axaml.cs",
+              "RelativeToolTip": "Views\\MainPage.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:38:08.036Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "CompletedTasksPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Views\\CompletedTasksPage.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\CompletedTasksPage.axaml.cs",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Views\\CompletedTasksPage.axaml.cs",
+              "RelativeToolTip": "Views\\CompletedTasksPage.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:39:48.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "tasklists",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\tasklists.csproj",
+              "RelativeDocumentMoniker": "tasklists.csproj",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\tasklists.csproj",
+              "RelativeToolTip": "tasklists.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T07:03:02.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "EditTaskViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\ViewModels\\EditTaskViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\ViewModels\\EditTaskViewModel.cs",
               "RelativeDocumentMoniker": "ViewModels\\EditTaskViewModel.cs",
-              "ToolTip": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\ViewModels\\EditTaskViewModel.cs",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\ViewModels\\EditTaskViewModel.cs",
               "RelativeToolTip": "ViewModels\\EditTaskViewModel.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -107,41 +210,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainWindowViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\ViewModels\\MainWindowViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
-              "ToolTip": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\ViewModels\\MainWindowViewModel.cs",
-              "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T07:34:00.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 10,
               "Title": "TODOLIST.cs",
-              "DocumentMoniker": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\Models\\TODOLIST.cs",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\Models\\TODOLIST.cs",
               "RelativeDocumentMoniker": "Models\\TODOLIST.cs",
-              "ToolTip": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\Models\\TODOLIST.cs",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\Models\\TODOLIST.cs",
               "RelativeToolTip": "Models\\TODOLIST.cs",
               "ViewState": "AgIAADUAAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-16T18:21:44.348Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-16T18:21:44.348Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "tasklists",
-              "DocumentMoniker": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\tasklists.csproj",
+              "DocumentIndex": 12,
+              "Title": "tasklists.csproj",
+              "DocumentMoniker": "C:\\Users\\SberKot\\Desktop\\project\\tasklists.csproj",
               "RelativeDocumentMoniker": "tasklists.csproj",
-              "ToolTip": "C:\\Users\\teawi\\Downloads\\Telegram Desktop\\tasklists\\tasklists.csproj",
+              "ToolTip": "C:\\Users\\SberKot\\Desktop\\project\\tasklists.csproj",
               "RelativeToolTip": "tasklists.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-12-18T06:57:20.047Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-18T06:57:20.047Z"
             }
           ]
         }

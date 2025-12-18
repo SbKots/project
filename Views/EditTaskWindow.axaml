@@ -4,8 +4,9 @@
         x:Class="tasklists.Views.EditTaskWindow"
         Title="Редактировать задачу"
         Width="400" Height="200"
-        x:DataType="vm:EditTaskViewModel">
-
+        x:DataType="vm:EditTaskViewModel"
+        RequestedThemeVariant="Light">
+        
     <StackPanel Margin="15" Spacing="10">
         <TextBlock Text= "Редактирование" HorizontalAlignment="Center" FontWeight="Bold" FontSize="18"/>
         <TextBox Text="{Binding Task.Title, Mode=TwoWay}" 
