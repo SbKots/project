@@ -1,0 +1,20 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:tasklists.ViewModels"
+        x:Class="tasklists.Views.EditTaskWindow"
+        Title="Редактировать задачу"
+        Width="400" Height="200"
+        x:DataType="vm:EditTaskViewModel">
+
+    <StackPanel Margin="15" Spacing="10">
+        <TextBlock Text= "Редактирование" HorizontalAlignment="Center" FontWeight="Bold" FontSize="18"/>
+        <TextBox Text="{Binding Task.Title, Mode=TwoWay}" 
+                 Watermark="Название задачи"/>
+        <TextBox Text="{Binding Task.Description, Mode=TwoWay}" 
+                 Watermark="Описание задачи" Height="60" AcceptsReturn="True"/>
+        <StackPanel Orientation="Horizontal" Spacing="10">
+            <Button Content="Сохранить" Command="{Binding SaveCommand}" Width="90"/>
+            <Button Content="Отмена" Command="{Binding CancelCommand}" Width="70"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
