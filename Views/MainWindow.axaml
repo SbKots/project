@@ -5,7 +5,7 @@
         x:DataType="vm:MainViewModel"
         Title="ToDo List"
         Width="450" Height="650"
-        MinWidth="450" MaxWidth="650"
+        MinWidth="450" MaxWidth="450"
         MinHeight="650" MaxHeight="650"
         RequestedThemeVariant="Light">
 

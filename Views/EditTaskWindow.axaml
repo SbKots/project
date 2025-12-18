@@ -14,7 +14,7 @@
         <TextBox Text="{Binding Task.Description, Mode=TwoWay}" 
                  Watermark="Описание задачи" Height="60" AcceptsReturn="True"/>
         <StackPanel Orientation="Horizontal" Spacing="10">
-            <Button Content="Сохранить" Command="{Binding SaveCommand}" Width="90"/>
+            <Button Content="Сохранить" Command="{Binding SaveCommand}" Width="92"/>
             <Button Content="Отмена" Command="{Binding CancelCommand}" Width="70"/>
         </StackPanel>
     </StackPanel>

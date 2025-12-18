@@ -1470,11 +1470,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\SberKot\\Desktop\\123\\project\\tasklists.csproj",
+      "projectUniqueName": "C:\\Users\\SberKot\\Documents\\GitHub\\project\\tasklists.csproj",
       "projectName": "tasklists",
-      "projectPath": "C:\\Users\\SberKot\\Desktop\\123\\project\\tasklists.csproj",
+      "projectPath": "C:\\Users\\SberKot\\Documents\\GitHub\\project\\tasklists.csproj",
       "packagesPath": "C:\\Users\\SberKot\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\SberKot\\Desktop\\123\\project\\obj\\",
+      "outputPath": "C:\\Users\\SberKot\\Documents\\GitHub\\project\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

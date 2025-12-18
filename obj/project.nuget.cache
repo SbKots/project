@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0QFlWdYHkcE=",
+  "dgSpecHash": "3jjtWjPKPdc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\SberKot\\Desktop\\123\\project\\tasklists.csproj",
+  "projectFilePath": "C:\\Users\\SberKot\\Documents\\GitHub\\project\\tasklists.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\SberKot\\.nuget\\packages\\avalonia\\11.3.6\\avalonia.11.3.6.nupkg.sha512",
     "C:\\Users\\SberKot\\.nuget\\packages\\avalonia.angle.windows.natives\\2.1.25547.20250602\\avalonia.angle.windows.natives.2.1.25547.20250602.nupkg.sha512",
