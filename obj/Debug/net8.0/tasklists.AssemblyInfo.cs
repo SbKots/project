@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tasklists")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40ca1861bc6366320d85a674e52dbec82d6b8fd6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a51e380b348caa6afb1fff76e1fde688d95bfc93")]
 [assembly: System.Reflection.AssemblyProductAttribute("tasklists")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tasklists")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

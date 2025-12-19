@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\views\\mainpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\mainpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\viewmodels\\edittaskviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\edittaskviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\viewmodels\\completedtasksviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\completedtasksviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\viewmodels\\booltotextdecorationsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\booltotextdecorationsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\views\\edittaskwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
@@ -19,28 +39,12 @@
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\edittaskwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:models\\todolist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\views\\mainpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\mainpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\views\\completedtaskspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:views\\completedtaskspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\viewmodels\\booltotextdecorationsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|solutionrelative:viewmodels\\booltotextdecorationsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7B1660A0-35A5-4A99-ACCF-8B8FB1F16AE4}|tasklists.csproj|c:\\users\\teawi\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\taskmanaget\\project\\views\\completedtaskspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -70,120 +74,60 @@
       "DocumentGroups": [
         {
           "DockedWidth": 220,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MainPage.axaml",
-              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainPage.axaml",
-              "RelativeDocumentMoniker": "Views\\MainPage.axaml",
-              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainPage.axaml",
-              "RelativeToolTip": "Views\\MainPage.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-18T16:37:49.4Z"
+              "DocumentIndex": 1,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T07:20:32.008Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "EditTaskWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\EditTaskWindow.axaml.cs",
-              "RelativeDocumentMoniker": "Views\\EditTaskWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\EditTaskWindow.axaml.cs",
-              "RelativeToolTip": "Views\\EditTaskWindow.axaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T09:46:04.178Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "EditTaskWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\EditTaskWindow.axaml",
-              "RelativeDocumentMoniker": "Views\\EditTaskWindow.axaml",
-              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\EditTaskWindow.axaml",
-              "RelativeToolTip": "Views\\EditTaskWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-17T07:39:41.34Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "EditTaskViewModel.cs",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\EditTaskViewModel.cs",
               "RelativeDocumentMoniker": "ViewModels\\EditTaskViewModel.cs",
               "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\EditTaskViewModel.cs",
               "RelativeToolTip": "ViewModels\\EditTaskViewModel.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAgwBkAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T07:34:02.276Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-17T07:34:02.276Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "TODOLIST.cs",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Models\\TODOLIST.cs",
               "RelativeDocumentMoniker": "Models\\TODOLIST.cs",
               "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Models\\TODOLIST.cs",
               "RelativeToolTip": "Models\\TODOLIST.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-16T18:21:44.348Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "CompletedTasksViewModel.cs",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\CompletedTasksViewModel.cs",
               "RelativeDocumentMoniker": "ViewModels\\CompletedTasksViewModel.cs",
               "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\CompletedTasksViewModel.cs",
               "RelativeToolTip": "ViewModels\\CompletedTasksViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-18T16:32:11.357Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "MainWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainWindow.axaml",
-              "RelativeDocumentMoniker": "Views\\MainWindow.axaml",
-              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainWindow.axaml",
-              "RelativeToolTip": "Views\\MainWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-17T07:39:52.289Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainWindowViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\MainWindowViewModel.cs",
-              "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
-              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\MainWindowViewModel.cs",
-              "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAawCQAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-17T07:34:00.683Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CompletedTasksPage.axaml",
-              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\CompletedTasksPage.axaml",
-              "RelativeDocumentMoniker": "Views\\CompletedTasksPage.axaml",
-              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\CompletedTasksPage.axaml",
-              "RelativeToolTip": "Views\\CompletedTasksPage.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-18T16:39:37.587Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 5,
               "Title": "BoolToTextDecorationsConverter.cs",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\BoolToTextDecorationsConverter.cs",
               "RelativeDocumentMoniker": "ViewModels\\BoolToTextDecorationsConverter.cs",
@@ -195,7 +139,76 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 0,
+              "Title": "MainPage.axaml",
+              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainPage.axaml",
+              "RelativeDocumentMoniker": "Views\\MainPage.axaml",
+              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainPage.axaml",
+              "RelativeToolTip": "Views\\MainPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T16:37:49.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditTaskWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\EditTaskWindow.axaml",
+              "RelativeDocumentMoniker": "Views\\EditTaskWindow.axaml",
+              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\EditTaskWindow.axaml",
+              "RelativeToolTip": "Views\\EditTaskWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T07:39:41.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T07:34:00.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditTaskWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\EditTaskWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\EditTaskWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\EditTaskWindow.axaml.cs",
+              "RelativeToolTip": "Views\\EditTaskWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:46:04.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T07:39:52.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CompletedTasksPage.axaml",
+              "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\CompletedTasksPage.axaml",
+              "RelativeDocumentMoniker": "Views\\CompletedTasksPage.axaml",
+              "ToolTip": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\CompletedTasksPage.axaml",
+              "RelativeToolTip": "Views\\CompletedTasksPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T16:39:37.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "MainWindow.axaml.cs",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainWindow.axaml.cs",
               "RelativeDocumentMoniker": "Views\\MainWindow.axaml.cs",
@@ -207,7 +220,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "MainPage.axaml.cs",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\MainPage.axaml.cs",
               "RelativeDocumentMoniker": "Views\\MainPage.axaml.cs",
@@ -219,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "CompletedTasksPage.axaml.cs",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\Views\\CompletedTasksPage.axaml.cs",
               "RelativeDocumentMoniker": "Views\\CompletedTasksPage.axaml.cs",
@@ -231,7 +244,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "tasklists",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\tasklists.csproj",
               "RelativeDocumentMoniker": "tasklists.csproj",
@@ -242,7 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "tasklists.csproj",
               "DocumentMoniker": "C:\\Users\\teawi\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\TaskManaget\\project\\tasklists.csproj",
               "RelativeDocumentMoniker": "tasklists.csproj",
