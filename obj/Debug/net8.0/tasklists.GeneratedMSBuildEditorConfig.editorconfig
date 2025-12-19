@@ -15,23 +15,21 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = tasklists
-build_property.ProjectDir = C:\Users\SberKot\Documents\GitHub\project\
+build_property.ProjectDir = C:\Users\teawi\OneDrive\Рабочий стол\TaskManaget\project\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
-build_property.EffectiveAnalysisLevelStyle = 8.0
-build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/SberKot/Documents/GitHub/project/App.axaml]
+[C:/Users/teawi/OneDrive/Рабочий стол/TaskManaget/project/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/SberKot/Documents/GitHub/project/Views/CompletedTasksPage.axaml]
+[C:/Users/teawi/OneDrive/Рабочий стол/TaskManaget/project/Views/CompletedTasksPage.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/SberKot/Documents/GitHub/project/Views/EditTaskWindow.axaml]
+[C:/Users/teawi/OneDrive/Рабочий стол/TaskManaget/project/Views/EditTaskWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/SberKot/Documents/GitHub/project/Views/MainPage.axaml]
+[C:/Users/teawi/OneDrive/Рабочий стол/TaskManaget/project/Views/MainPage.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/SberKot/Documents/GitHub/project/Views/MainWindow.axaml]
+[C:/Users/teawi/OneDrive/Рабочий стол/TaskManaget/project/Views/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

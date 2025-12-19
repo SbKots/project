@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\SberKot\\Documents\\GitHub\\project\\tasklists.csproj": {}
+    "C:\\Users\\teawi\\OneDrive\\Рабочий стол\\TaskManaget\\project\\tasklists.csproj": {}
   },
   "projects": {
-    "C:\\Users\\SberKot\\Documents\\GitHub\\project\\tasklists.csproj": {
+    "C:\\Users\\teawi\\OneDrive\\Рабочий стол\\TaskManaget\\project\\tasklists.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\SberKot\\Documents\\GitHub\\project\\tasklists.csproj",
+        "projectUniqueName": "C:\\Users\\teawi\\OneDrive\\Рабочий стол\\TaskManaget\\project\\tasklists.csproj",
         "projectName": "tasklists",
-        "projectPath": "C:\\Users\\SberKot\\Documents\\GitHub\\project\\tasklists.csproj",
-        "packagesPath": "C:\\Users\\SberKot\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\SberKot\\Documents\\GitHub\\project\\obj\\",
+        "projectPath": "C:\\Users\\teawi\\OneDrive\\Рабочий стол\\TaskManaget\\project\\tasklists.csproj",
+        "packagesPath": "C:\\Users\\teawi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\teawi\\OneDrive\\Рабочий стол\\TaskManaget\\project\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\SberKot\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\teawi\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -43,8 +39,7 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.300"
+        }
       },
       "frameworks": {
         "net8.0": {
@@ -91,7 +86,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
